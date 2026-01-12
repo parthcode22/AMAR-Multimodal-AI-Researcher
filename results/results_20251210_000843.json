@@ -1,0 +1,74 @@
+{
+  "citations": [
+    "[1] Dilshara Herath, Chinthaka Abeyrathne, Prabhani Ja..., \"Vision-Based Driver Drowsiness Monitoring: Comparative Analysis of YOLOv5-v11 Models\", 2025.",
+    "[2] Maryam Hashemi, Alireza Mirrashid, Aliasghar Behes..., \"Driver Safety Development Real Time Driver Drowsiness Detection System Based on Convolutional Neural Network\", 2020.",
+    "[3] Biying Fu, Fadi Boutros, Chin-Teng Lin, Naser Dame..., \"A Survey on Drowsiness Detection -- Modern Applications and Methods\", 2024.",
+    "[4] Eunmok Yang, Okyeon Yi, \"Enhancing Road Safety: Deep Learning-Based Intelligent Driver Drowsiness Detection for Advanced Driver-Assistance Systems\", 2024.",
+    "[5] Koichi Fujiwara, Hiroki Iwamoto, Kentaro Hori, M. ..., \"Driver Drowsiness Detection Using R-R Interval of Electrocardiogram and Self-Attention Autoencoder\", 2024."
+  ],
+  "overview": "# Introduction\nDrowsiness detection is a critical area of research, particularly in ensuring safety in workplaces or behind the wheel, enhancing productivity, and healthcare across diverse domains [A Survey on Drowsiness Detection -- Modern Applications and Methods:p1]. This literature review aims to summarize the main approaches, key findings, comparisons across approaches, gaps, and open questions in drowsiness detection.",
+  "snippets": [
+    "In conclusion, drowsiness detection is a vital area of research with various approaches, including physiological and vision-based methods. While there have been advancements in deep learning-based methods, there are still limitations and challenges to be addressed in future research."
+  ],
+  "evaluation": {
+    "score": "2.8 / 5.0",
+    "strengths": "Clarity: Clear writing Coherence: Logical flow",
+    "weaknesses": "Rigor: Lacks depth Novelty: Not original Evidence_Use: Lacks support Critic identified 5 areas for improvement.",
+    "recommendation": "Needs more depth"
+  },
+  "meta": {
+    "papers": 5,
+    "snippets": 1,
+    "chunks": 2672,
+    "overallRating": "2.8 / 5.0",
+    "timestamp": "",
+    "decision": "Major Revision"
+  },
+  "full_review": "# Introduction\nDrowsiness detection is a critical area of research, particularly in ensuring safety in workplaces or behind the wheel, enhancing productivity, and healthcare across diverse domains [A Survey on Drowsiness Detection -- Modern Applications and Methods:p1]. This literature review aims to summarize the main approaches, key findings, comparisons across approaches, gaps, and open questions in drowsiness detection.\n\n# Key Findings\nAddressing sub-question sq1, the main approaches in drowsiness detection are categorized under physiological and vision-based approaches [A Survey on Drowsiness Detection -- Modern Applications and Methods:p2]. For sub-question sq2, the key findings about drowsiness detection include the use of physiological signals and vision-based monitoring [A Survey on Drowsiness Detection -- Modern Applications and Methods:p2]. Sub-question sq3 is addressed by noting that methods commonly used in drowsiness detection include traditional machine learning and deep learning-based methods [A Survey on Drowsiness Detection -- Modern Applications and Methods:p10].\n\n# Comparisons Across Approaches\nComparing physiological and vision-based approaches, databases for the development and evaluation of vision-based drowsiness detection schemes are compared to physiological signals [A Survey on Drowsiness Detection -- Modern Applications and Methods:p10]. A similar trend from traditional machine learning to deep learning-based methods for drowsiness detection can be observed over time.\n\n# Gaps and Open Questions\nFor sub-question sq4, limitations within this research area are categorized under physiological and vision-based approaches, and potential solutions and actionable suggestions are presented [A Survey on Drowsiness Detection -- Modern Applications and Methods:p2]. Sub-question sq5 is addressed by noting that future research directions include the development of more accurate and real-time drowsiness detection methods [A Survey on Drowsiness Detection -- Modern Applications and Methods:p2].\n\n# Conclusion\nIn conclusion, drowsiness detection is a vital area of research with various approaches, including physiological and vision-based methods. While there have been advancements in deep learning-based methods, there are still limitations and challenges to be addressed in future research.",
+  "critic_report": {
+    "issues": [
+      "The review lacks specific examples and detailed analysis of the approaches, key findings, and comparisons across approaches in drowsiness detection.",
+      "The evidence snippets provided do not directly support the claims made in the review, and there is a lack of diversity in the snippets, with many being identical or very similar.",
+      "The review does not critically evaluate the strengths and limitations of the different approaches, and the conclusions drawn are somewhat generic and lack depth.",
+      "There is an over-reliance on a single source, 'A Survey on Drowsiness Detection -- Modern Applications and Methods', which may not provide a comprehensive view of the field.",
+      "The review could benefit from more nuanced discussions on the gaps and open questions in drowsiness detection research, including potential avenues for future studies."
+    ],
+    "improvement_suggestions": [
+      "Incorporate a wider range of evidence snippets that directly support the claims made in the review, including diverse studies and methodologies.",
+      "Provide more detailed and specific examples of the different approaches, including their applications, advantages, and limitations.",
+      "Conduct a more critical evaluation of the existing literature, highlighting areas of agreement and disagreement, and discussing the implications of the findings.",
+      "Consider including more recent studies and advancements in the field to ensure the review remains current and relevant.",
+      "Offer more concrete and actionable suggestions for future research directions, including potential methodologies, datasets, and applications."
+    ]
+  },
+  "reviewer_report": {
+    "scores": {
+      "Clarity": {
+        "score": 4,
+        "justification": "Clear writing"
+      },
+      "Rigor": {
+        "score": 2,
+        "justification": "Lacks depth"
+      },
+      "Novelty": {
+        "score": 2,
+        "justification": "Not original"
+      },
+      "Coherence": {
+        "score": 4,
+        "justification": "Logical flow"
+      },
+      "Evidence_Use": {
+        "score": 2,
+        "justification": "Lacks support"
+      },
+      "Citation_Correctness": {
+        "score": 3,
+        "justification": "Mostly correct"
+      }
+    },
+    "decision": "Major Revision",
+    "comments": "Needs more depth"
+  }
+}

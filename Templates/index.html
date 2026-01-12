@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMAR - Autonomous Multi-Agent Researcher</title>
+    <!-- FIXED: Link to CSS in static folder -->
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="nav-left">
+                <div class="nav-logo">A</div>
+                <div class="nav-title">
+                    <span class="nav-title-main">AMAR</span>
+                    <span class="nav-title-sub">Autonomous Multi-Agent Researcher</span>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="#workspace">Workspace</a>
+                <a href="#citations">Citations</a>
+                <a href="#overview">Literature</a>
+                <a href="#evaluation">Evaluation</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <!-- Hero -->
+        <section class="hero">
+            <h1 class="hero-title">Research faster with autonomous multi‑agents.</h1>
+            <p class="hero-subtitle">
+                Upload a paper or enter a research question. AMAR scans the literature,
+                extracts evidence with citations, builds an overview, and scores the strength of the evidence.
+            </p>
+            <div class="hero-badges">
+                <span class="badge">PDF ingestion</span>
+                <span class="badge">Evidence graph</span>
+                <span class="badge">Reviewer‑style critique</span>
+            </div>
+        </section>
+
+        <!-- Workspace: upload + text -->
+        <section class="workspace" id="workspace">
+            <!-- Left: input -->
+            <div class="panel">
+                <div class="panel-header">
+                    <div>
+                        <div class="panel-title">Input source</div>
+                        <div class="panel-subtitle">Upload a PDF or provide a research topic.</div>
+                    </div>
+                </div>
+
+                <div class="upload-area" id="uploadArea">
+                    <strong>Drop a PDF here or choose a file</strong>
+                    <p class="upload-hint">Max 25 MB • Research articles, theses, or survey PDFs</p>
+                    <div class="upload-controls">
+                        <label class="file-input-label">
+                            <span>📄</span><span>Select PDF</span>
+                            <input type="file" id="pdfInput" accept="application/pdf">
+                        </label>
+                        <button class="clear-btn" type="button" id="clearFileBtn">Clear</button>
+                    </div>
+                    <div class="file-name" id="fileName">No file selected.</div>
+                </div>
+
+                <div class="text-input">
+                    <textarea id="textQuery"
+                        placeholder="Or describe your research question, e.g. 'Impact of multi-agent systems on automated literature review workflows'."></textarea>
+                </div>
+
+                <div class="primary-actions">
+                    <button class="btn-primary" id="runBtn" type="button">
+                        Run AMAR & Generate Overview
+                    </button>
+                    <button class="btn-ghost" id="downloadSummaryBtn" type="button" disabled>
+                        Download Results (JSON)
+                    </button>
+                    <span class="status-text" id="statusText">Waiting for input.</span>
+                </div>
+            </div>
+
+            <!-- Right: quick meta -->
+            <aside class="panel">
+                <div class="panel-header">
+                    <div>
+                        <div class="panel-title">Run snapshot</div>
+                        <div class="panel-subtitle">Overview of the current analysis.</div>
+                    </div>
+                </div>
+                <div class="summary-info" id="snapshot">
+                    <div class="summary-row">
+                        <span class="summary-label">Surveyed papers</span>
+                        <span class="summary-value" id="papersCount">0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span class="summary-label">Evidence snippets</span>
+                        <span class="summary-value" id="snippetsCount">0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span class="summary-label">Overall rating</span>
+                        <span class="summary-value" id="overallRating">–</span>
+                    </div>
+                    <div class="summary-row">
+                        <span class="summary-label">Last run</span>
+                        <span class="summary-value" id="lastRun">Not started</span>
+                    </div>
+                    <div class="summary-pill-row">
+                        <span class="pill">Methodology</span>
+                        <span class="pill">Reproducibility</span>
+                        <span class="pill">Coverage</span>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <!-- Output sections -->
+        <section class="output">
+            <!-- Left column -->
+            <div class="output-left">
+                <!-- Citations list -->
+                <section class="section" id="citations">
+                    <div class="section-header">Citations list</div>
+                    <div class="section-sub">Surveyed references with short identifiers.</div>
+                    <div class="section-body" id="citationsBody">
+                        <p>No run yet. Run AMAR to populate citations.</p>
+                    </div>
+                </section>
+
+                <!-- Literature overview -->
+                <section class="section" id="overview">
+                    <div class="section-header">Literature overview</div>
+                    <div class="section-sub">High‑level narrative across the surveyed papers.</div>
+                    <div class="section-body" id="overviewBody">
+                        <p>The overview will summarise recurring themes, methods, datasets, and gaps once a run
+                            completes.</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right column -->
+            <div class="output-right">
+                <!-- Evidence snippets -->
+                <section class="section">
+                    <div class="section-header">Evidence snippets</div>
+                    <div class="section-sub">Key claims with inline citations.</div>
+                    <div class="section-body" id="snippetsBody">
+                        <p>Evidence snippets from relevant papers will appear here after processing.</p>
+                    </div>
+                </section>
+
+                <!-- Overview evaluation -->
+                <section class="section" id="evaluation">
+                    <div class="section-header">Overview evaluation</div>
+                    <div class="section-sub">Reviewer‑style scoring and comments.</div>
+                    <div class="section-body" id="evaluationBody">
+                        <p>The evaluation block will provide brief strengths, weaknesses, and an overall numeric score.
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <!-- Chat Section -->
+        <section class="section">
+            <div class="section-header">Chat with RAG</div>
+            <div class="section-sub">Ask questions from ingested research papers.</div>
+
+            <div class="chat-messages" id="chatBody">
+                <p class="chat-placeholder">No messages yet. Start asking questions!</p>
+            </div>
+
+            <div class="chat-input-area">
+                <textarea id="chatInput" placeholder="Ask something about the research..."></textarea>
+                <button id="chatBtn" class="btn-primary" type="button">Send</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-inner">
+            <span>© <span id="yearSpan"></span> AMAR · Autonomous Multi‑Agent Researcher</span>
+            <div class="footer-links">
+                <a href="#workspace">Workspace</a>
+                <a href="#citations">Docs</a>
+                <a href="#overview">Changelog</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FIXED: Link to JS files in static folder -->
+    <script src="/static/js/main.js"></script>
+    <script src="/static/js/chat.js"></script>
+</body>
+</html>

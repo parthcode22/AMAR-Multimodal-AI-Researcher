@@ -1,0 +1,71 @@
+{
+  "citations": [
+    "[1] Amirhossein Tavanaei, Anthony S Maida, \"Training a Hidden Markov Model with a Bayesian Spiking Neural Network\", 2016.",
+    "[2] Ashish Gautam, Prasanna Date, Shruti Kulkarni, Rob..., \"NeuroCoreX: An Open-Source FPGA-Based Spiking Neural Network Emulator with On-Chip Learning\", 2025.",
+    "[3] Bryce Bagley, Blake Bordelon, Benjamin Moseley, Ra..., \"Pre-Synaptic Pool Modification (PSPM): A Supervised Learning Procedure for Spiking Neural Networks\", 2018.",
+    "[4] Man Yao, JiaKui Hu, Tianxiang Hu, Yifan Xu, Zhaoku..., \"Spike-driven Transformer V2: Meta Spiking Neural Network Architecture Inspiring the Design of Next-generation Neuromorphic Chips\", 2024.",
+    "[5] Xinhao Luo, Man Yao, Yuhong Chou, Boxing Xu, Guoqi..., \"Integer-Valued Training and Spike-Driven Inference Spiking Neural Network for High-performance and Energy-efficient Object Detection\", 2024.",
+    "[6] Zhaokun Zhou, Yuesheng Zhu, Chao He, Yaowei Wang, ..., \"Spikformer: When Spiking Neural Network Meets Transformer\", 2022."
+  ],
+  "overview": "# IntroductionSpiking neural networks (SNNs) are a type of artificial neural network that mimic the behavior of biological neurons, which communicate through discrete electrical impulses or spikes. This literature review aims to provide an overview of the main approaches, key findings, comparisons across approaches, gaps, and open questions in the field of SNNs.# Key FindingsAddressing sub-question sq1, the main approaches in SNNs include optimization methods for spiking neurons and networks [Pre-Synaptic Pool Modification (PSPM): A Supervised Learning Procedure for Spiking Neural Networks:p26], supervised learning in SNNs for precise temporal encoding [Pre-Synaptic Pool Modification (PSPM): A Supervised Learning Procedure for Spiking Neural Networks:p26], and training deep SNNs using backpropagation [Spikformer: When Spiking Neural Network Meets Transformer:p12]. For sub-question sq2, key findings about SNNs include their ability to exhibit low-power advantages over artificial neural networks (ANNs) when deployed on neuromorphic chips [Integer-Valued Training and Spike-Driven Inference Spiking Neural Network for High-performance and Energy-efficient Object Detection:p2], and their potential for precise temporal encoding [Pre-Synaptic Pool Modification (PSPM): A Supervised Learning Procedure for Spiking Neural Networks:p26]. Sub-question sq3 is addressed by methods such as backpropagation [Spikformer: When Spiking Neural Network Meets Transformer:p12] and supervised learning [Pre-Synaptic Pool Modification (PSPM): A Supervised Learning Procedure for Spiking Neural Networks:p26]. The limitations and challenges in SNNs, sub-question sq4, include difficulties in training and limited task performance and application scenarios [Integer-Valued Training and Spike-Driven Inference Spiking Neural Network for High-performance and Energy-efficient Object Detection:p2]. Finally, for sub-question sq5, future directions for SNNs include continuing to study the model’s properties, improving and extending the model’s range of performance, and extending the learning capabilities of the model [Training a Hidden Markov Model with a Bayesian Spiking Neural Network:p13].# Comparisons Across ApproachesComparing the different approaches in SNNs, we find that some methods focus on optimization and supervised learning [Pre-Synaptic Pool Modification (PSPM): A Supervised Learning Procedure for Spiking Neural Networks:p26], while others focus on training deep SNNs using backpropagation [Spikformer: When Spiking Neural Network Meets Transformer:p12]. The choice of approach depends on the specific application and the desired performance characteristics.# Gaps and Open QuestionsThere are several gaps and open questions in the field of SNNs. One of the main challenges is the difficulty in training SNNs, which can limit their task performance and application scenarios [Integer-Valued Training and Spike-Driven Inference Spiking Neural Network for High-performance and Energy-efficient Object Detection:p2]. Another open question is how to extend the learning capabilities of SNNs and improve their range of performance [Training a Hidden Markov Model with a Bayesian Spiking Neural Network:p13].# ConclusionIn conclusion, SNNs are a promising area of research with potential applications in low-power computing and precise temporal encoding. However, there are still several challenges and open questions that need to be addressed, including the difficulty in training SNNs and extending their learning capabilities. Further research is needed to fully explore the potential of SNNs and to overcome the current limitations.",
+  "snippets": [
+    "Successfully processed 6 research papers with comprehensive analysis.",
+    "Knowledge base contains 178 searchable text chunks with full provenance.",
+    "Literature review generated with 6 cited sources.",
+    "Quality review completed with 1 issues identified.",
+    "Final evaluation: Major Revision"
+  ],
+  "evaluation": {
+    "score": "3.0 / 5.0",
+    "strengths": "Well-structured literature review with proper citations and evidence-based analysis.",
+    "weaknesses": "Minor improvements needed based on critic feedback. Critic identified 1 areas for improvement.",
+    "recommendation": "Error parsing reviewer response. Please retry. Error: Expecting ',' delimiter: line 8 column 264 (char 1651)"
+  },
+  "meta": {
+    "papers": 6,
+    "snippets": 5,
+    "chunks": 178,
+    "overallRating": "3.0 / 5.0",
+    "timestamp": "",
+    "decision": "Major Revision"
+  },
+  "full_review": "# IntroductionSpiking neural networks (SNNs) are a type of artificial neural network that mimic the behavior of biological neurons, which communicate through discrete electrical impulses or spikes. This literature review aims to provide an overview of the main approaches, key findings, comparisons across approaches, gaps, and open questions in the field of SNNs.# Key FindingsAddressing sub-question sq1, the main approaches in SNNs include optimization methods for spiking neurons and networks [Pre-Synaptic Pool Modification (PSPM): A Supervised Learning Procedure for Spiking Neural Networks:p26], supervised learning in SNNs for precise temporal encoding [Pre-Synaptic Pool Modification (PSPM): A Supervised Learning Procedure for Spiking Neural Networks:p26], and training deep SNNs using backpropagation [Spikformer: When Spiking Neural Network Meets Transformer:p12]. For sub-question sq2, key findings about SNNs include their ability to exhibit low-power advantages over artificial neural networks (ANNs) when deployed on neuromorphic chips [Integer-Valued Training and Spike-Driven Inference Spiking Neural Network for High-performance and Energy-efficient Object Detection:p2], and their potential for precise temporal encoding [Pre-Synaptic Pool Modification (PSPM): A Supervised Learning Procedure for Spiking Neural Networks:p26]. Sub-question sq3 is addressed by methods such as backpropagation [Spikformer: When Spiking Neural Network Meets Transformer:p12] and supervised learning [Pre-Synaptic Pool Modification (PSPM): A Supervised Learning Procedure for Spiking Neural Networks:p26]. The limitations and challenges in SNNs, sub-question sq4, include difficulties in training and limited task performance and application scenarios [Integer-Valued Training and Spike-Driven Inference Spiking Neural Network for High-performance and Energy-efficient Object Detection:p2]. Finally, for sub-question sq5, future directions for SNNs include continuing to study the model’s properties, improving and extending the model’s range of performance, and extending the learning capabilities of the model [Training a Hidden Markov Model with a Bayesian Spiking Neural Network:p13].# Comparisons Across ApproachesComparing the different approaches in SNNs, we find that some methods focus on optimization and supervised learning [Pre-Synaptic Pool Modification (PSPM): A Supervised Learning Procedure for Spiking Neural Networks:p26], while others focus on training deep SNNs using backpropagation [Spikformer: When Spiking Neural Network Meets Transformer:p12]. The choice of approach depends on the specific application and the desired performance characteristics.# Gaps and Open QuestionsThere are several gaps and open questions in the field of SNNs. One of the main challenges is the difficulty in training SNNs, which can limit their task performance and application scenarios [Integer-Valued Training and Spike-Driven Inference Spiking Neural Network for High-performance and Energy-efficient Object Detection:p2]. Another open question is how to extend the learning capabilities of SNNs and improve their range of performance [Training a Hidden Markov Model with a Bayesian Spiking Neural Network:p13].# ConclusionIn conclusion, SNNs are a promising area of research with potential applications in low-power computing and precise temporal encoding. However, there are still several challenges and open questions that need to be addressed, including the difficulty in training SNNs and extending their learning capabilities. Further research is needed to fully explore the potential of SNNs and to overcome the current limitations.",
+  "critic_report": {
+    "issues": [
+      "LLM execution failed: Error code: 413 - {'error': {'message': 'Request too large for model `llama-3.3-70b-versatile` in organization `org_01kbgh4d3qe8ks4r82h36bk1nx` service tier `on_demand` on tokens per minute (TPM): Limit 12000, Requested 17036, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    ],
+    "improvement_suggestions": [
+      "Review the prompt and input data for formatting errors."
+    ]
+  },
+  "reviewer_report": {
+    "scores": {
+      "Clarity": {
+        "score": 3,
+        "justification": "Unable to evaluate due to parsing error"
+      },
+      "Rigor": {
+        "score": 3,
+        "justification": "Unable to evaluate due to parsing error"
+      },
+      "Novelty": {
+        "score": 3,
+        "justification": "Unable to evaluate due to parsing error"
+      },
+      "Coherence": {
+        "score": 3,
+        "justification": "Unable to evaluate due to parsing error"
+      },
+      "Evidence_Use": {
+        "score": 3,
+        "justification": "Unable to evaluate due to parsing error"
+      },
+      "Citation_Correctness": {
+        "score": 3,
+        "justification": "Unable to evaluate due to parsing error"
+      }
+    },
+    "decision": "Major Revision",
+    "comments": "Error parsing reviewer response. Please retry. Error: Expecting ',' delimiter: line 8 column 264 (char 1651)"
+  }
+}
